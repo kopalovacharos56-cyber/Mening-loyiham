@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="caros"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 02:35:51 "/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtUFMyTzA0TjsyMDI2LTEyLTE4OyIxMjoxNjoyOSAiOzI4Nzg="/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtUFMyTzA0TjsyMDI2LTEyLTE4OyIwMjozNTo1MSAiOzI7Mjk4Mg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <output expression="&quot;SONI KIRITING&quot;" newline="True"/>
+            <input variable="a"/>
+            <if expression="a%2=0">
+                <then>
+                    <output expression="&quot;juft&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;toq&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
